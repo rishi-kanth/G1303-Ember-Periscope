@@ -130,3 +130,24 @@ button{border:1px solid #a96c43;border-radius:3px;background:linear-gradient(#75
 button:hover{filter:brightness(1.2);box-shadow:0 0 16px rgba(242,163,94,.18)}
 button:focus-visible,canvas:focus-visible{outline:2px solid #ffc078;outline-offset:3px}
 @media(max-width:600px){body{padding:10px}.game-wrapper{padding:12px}}
+
+
+/* Forge console details: heat-tempered control cards and etched dividers */
+.controls > div {
+  flex: 1 1 220px;
+  padding: 13px 15px;
+  border: 1px solid rgba(202,133,83,.22);
+  border-left: 3px solid rgba(242,163,94,.72);
+  background: linear-gradient(125deg,rgba(91,49,28,.28),rgba(17,15,14,.34));
+  transition: transform .2s ease,border-color .2s ease,background .2s ease;
+}
+.controls > div:hover {
+  transform: translateY(-2px);
+  border-color: rgba(242,163,94,.52);
+  background: linear-gradient(125deg,rgba(117,62,34,.34),rgba(17,15,14,.4));
+}
+.controls h3 { padding-bottom:8px; border-bottom:1px solid rgba(242,163,94,.2); }
+.controls p { line-height:1.75; }
+kbd { display:inline-block; min-width:27px; text-align:center; }
+footer { line-height:1.8; }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
