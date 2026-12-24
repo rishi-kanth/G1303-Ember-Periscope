@@ -55,3 +55,6 @@ button:focus-visible,kbd:focus-visible{box-shadow:0 0 0 3px rgba(255,155,82,.18)
 
 /* 11. Improve control card heading accents */
 .controls h3{color:#ffd09b;text-transform:uppercase;text-shadow:0 0 12px rgba(255,155,82,.12)}
+
+/* 12. Improve control copy readability */
+.controls p{color:#d0b8a3}footer{color:#b99b81}
