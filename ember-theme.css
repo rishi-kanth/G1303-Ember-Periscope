@@ -46,3 +46,6 @@ header{position:relative}header:after{content:"";display:block;width:84px;height
 
 /* 8. Enhance canvas frame depth */
 canvas{background:#100c09;outline:1px solid rgba(255,205,157,.08);outline-offset:2px}
+
+/* 9. Add warm focus treatment to interactive controls */
+button:focus-visible,kbd:focus-visible{box-shadow:0 0 0 3px rgba(255,155,82,.18)}
