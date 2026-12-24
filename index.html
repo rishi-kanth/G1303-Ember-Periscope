@@ -1,14 +1,17 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100b09">
+    <meta name="description" content="Redirect the ember beam, outsmart the forge sentries, and survive the blacksmith's optical security system.">
     <title>G1303 - Ember Periscope</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Oxanium:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <div class="game-wrapper">
     <header>
         <div>
@@ -17,11 +20,9 @@
         </div>
         <div class="status">● FORGE ONLINE</div>
     </header>
-
     <main>
-        <canvas id="gameCanvas" width="1000" height="620"></canvas>
+        <canvas id="gameCanvas" width="1000" height="620" aria-label="Ember Periscope game board"></canvas>
     </main>
-
     <section class="controls">
         <div>
             <h3>PRISM CONTROLS</h3>
@@ -29,14 +30,12 @@
             <p><kbd>Q</kbd> Rotate anticlockwise</p>
             <p><kbd>E</kbd> Rotate clockwise</p>
         </div>
-
         <div>
             <h3>GAME CONTROLS</h3>
             <p><kbd>SPACE</kbd> Rotate selected prism</p>
             <p><kbd>ENTER</kbd> Start / Continue</p>
             <p><kbd>R</kbd> Restart</p>
         </div>
-
         <div>
             <h3>OBJECTIVE</h3>
             <p>Redirect the light beam.</p>
@@ -44,12 +43,8 @@
             <p>Reach the exit with a clear beam.</p>
         </div>
     </section>
-
-    <footer>
-        CONTROL THE LIGHT. WATCH THE GRAVITY. SURVIVE THE FORGE.
-    </footer>
+    <footer>CONTROL THE LIGHT. WATCH THE GRAVITY. SURVIVE THE FORGE.</footer>
 </div>
-
 <script src="script.js"></script>
 </body>
 </html>
