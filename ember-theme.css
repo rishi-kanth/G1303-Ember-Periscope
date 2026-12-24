@@ -37,3 +37,6 @@ body{background-image:radial-gradient(ellipse at 50% 0%,rgba(143,69,40,.16),tran
 
 /* 5. Improve heading typography hierarchy */
 h1{letter-spacing:1.4px;text-transform:uppercase}header p{color:#c5a58b;text-transform:uppercase}
+
+/* 6. Add subtle header separator treatment */
+header{position:relative}header:after{content:"";display:block;width:84px;height:2px;margin-top:13px;background:linear-gradient(90deg,var(--ember),transparent);opacity:.8}
