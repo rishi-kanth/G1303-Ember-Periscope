@@ -190,3 +190,18 @@ body {
   box-shadow: 0 28px 90px rgba(0,0,0,.72), 0 0 34px var(--forge-glow), inset 0 1px rgba(255,225,190,.08);
   padding: clamp(14px, 2.4vw, 26px);
 }
+
+
+/* Add a subtle molten top accent */
+.game-wrapper { isolation: isolate; }
+.game-wrapper::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 7%;
+  right: 7%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #b85d31, #ffe0a8, #ff9a50, transparent);
+  box-shadow: 0 0 20px rgba(255, 155, 80, .38);
+}
