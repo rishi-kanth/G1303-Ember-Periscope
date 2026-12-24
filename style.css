@@ -205,3 +205,11 @@ body {
   background: linear-gradient(90deg, transparent, #b85d31, #ffe0a8, #ff9a50, transparent);
   box-shadow: 0 0 20px rgba(255, 155, 80, .38);
 }
+
+
+/* Improve header alignment and spacing */
+header {
+  padding: 4px 2px 18px;
+  border-bottom: 1px solid var(--forge-line);
+  margin-bottom: 18px;
+}
