@@ -34,3 +34,6 @@ button:focus-visible{outline:2px solid var(--ember-light);outline-offset:3px}
 
 /* 4. Refine page background atmosphere */
 body{background-image:radial-gradient(ellipse at 50% 0%,rgba(143,69,40,.16),transparent 42%),radial-gradient(ellipse at 100% 70%,rgba(255,155,82,.06),transparent 35%),radial-gradient(ellipse at 0% 85%,rgba(97,48,28,.12),transparent 38%),linear-gradient(180deg,#100c0a,#090807)}
+
+/* 5. Improve heading typography hierarchy */
+h1{letter-spacing:1.4px;text-transform:uppercase}header p{color:#c5a58b;text-transform:uppercase}
