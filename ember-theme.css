@@ -67,3 +67,6 @@ kbd{padding:3px 7px;color:#ffe3c4;border:1px solid rgba(224,158,107,.24);border-
 
 /* 15. Add consistent link styling */
 a{color:#ffc18a;text-decoration-color:rgba(255,193,138,.4);text-underline-offset:3px}a:hover{color:#ffe0bb;text-decoration-color:currentColor}
+
+/* 16. Strengthen button hover and active feedback */
+button:hover{border-color:#d18a58;background:linear-gradient(#895334,#4b2c1d);box-shadow:0 0 0 1px rgba(255,190,133,.08),0 7px 20px rgba(0,0,0,.24),0 0 18px rgba(255,155,82,.12)}button:active{filter:brightness(.92)}
