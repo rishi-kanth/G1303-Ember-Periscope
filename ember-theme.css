@@ -40,3 +40,6 @@ h1{letter-spacing:1.4px;text-transform:uppercase}header p{color:#c5a58b;text-tra
 
 /* 6. Add subtle header separator treatment */
 header{position:relative}header:after{content:"";display:block;width:84px;height:2px;margin-top:13px;background:linear-gradient(90deg,var(--ember),transparent);opacity:.8}
+
+/* 7. Tune status pill contrast */
+.status{color:#ffe1bd;background:linear-gradient(120deg,rgba(128,68,35,.35),rgba(45,28,20,.55));box-shadow:inset 0 1px rgba(255,226,192,.08),0 0 18px rgba(255,155,82,.06)}
