@@ -1,0 +1,30 @@
+/* Ember Periscope — 20 visual refinements */
+:root{color-scheme:dark;--ember:#ff9b52;--ember-light:#ffd08a;--muted:#b99b81;--line:rgba(222,145,91,.25);--ui:"Inter","Segoe UI",system-ui,sans-serif;--display:"Trebuchet MS","Segoe UI",sans-serif}
+html{scroll-behavior:smooth}
+body{font-family:var(--ui);line-height:1.5;background:radial-gradient(ellipse at 50% 105%,rgba(210,75,25,.2),transparent 48%),radial-gradient(ellipse at 12% 8%,rgba(139,77,43,.13),transparent 32%),#0b0908;-webkit-font-smoothing:antialiased}
+.game-wrapper{width:min(1080px,100%);position:relative;isolation:isolate;overflow:hidden;border:1px solid rgba(193,119,67,.68);border-radius:8px;background:linear-gradient(145deg,#2b1c14,#110d0b 72%);box-shadow:0 26px 80px rgba(0,0,0,.72),inset 0 1px rgba(255,224,190,.08),0 0 36px rgba(194,91,43,.08)}
+.game-wrapper:before{content:"";position:absolute;z-index:-1;top:0;left:7%;right:7%;height:2px;background:linear-gradient(90deg,transparent,var(--ember),#ffe0aa,var(--ember),transparent);box-shadow:0 0 18px rgba(255,126,54,.2)}
+.game-wrapper:after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px);background-size:100% 5px}
+header{padding:2px 2px 16px;border-bottom:1px solid var(--line);margin-bottom:18px}
+h1{font-family:var(--display);font-size:clamp(19px,3vw,27px);font-weight:800;color:var(--ember-light);text-shadow:0 0 22px rgba(242,163,94,.22);line-height:1.2}
+header p{font-size:10px;font-weight:600;letter-spacing:1.7px;line-height:1.5}
+.status{padding:8px 12px;border:1px solid rgba(229,154,75,.36);border-radius:999px;background:rgba(107,62,34,.2);font-weight:800;letter-spacing:1.1px;text-shadow:0 0 12px rgba(229,154,75,.35)}
+main{position:relative}
+canvas{border:1px solid #a66b43;border-radius:5px;box-shadow:inset 0 0 42px rgba(0,0,0,.42),0 10px 30px rgba(0,0,0,.38),0 0 0 4px rgba(112,65,39,.12);touch-action:manipulation}
+canvas:focus-visible{outline:2px solid var(--ember-light);outline-offset:4px}
+.controls{gap:14px;padding:20px 0 18px;border-bottom:1px solid var(--line)}
+.controls>div{flex:1 1 220px;min-width:0;padding:14px 16px;border:1px solid rgba(202,133,83,.22);border-left:3px solid rgba(242,163,94,.72);border-radius:4px;background:linear-gradient(125deg,rgba(91,49,28,.28),rgba(17,15,14,.34));transition:transform .2s ease,border-color .2s ease,background .2s ease,box-shadow .2s ease}
+.controls>div:hover{transform:translateY(-2px);border-color:rgba(242,163,94,.52);background:linear-gradient(125deg,rgba(117,62,34,.34),rgba(17,15,14,.4));box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.controls h3{padding-bottom:8px;border-bottom:1px solid rgba(242,163,94,.2);font-family:var(--display);font-size:11px;font-weight:800;letter-spacing:1.25px}
+.controls p{font-size:11px;line-height:1.75}
+kbd{display:inline-block;min-width:28px;margin-right:3px;border-radius:3px;background:linear-gradient(#513526,#302018);font-family:var(--ui);font-size:10px;font-weight:800;text-align:center;box-shadow:inset 0 1px rgba(255,255,255,.08),0 2px 0 #1b120e}
+footer{padding-top:16px;font-weight:700;letter-spacing:1.25px;line-height:1.8}
+button{border:1px solid #a96c43;border-radius:4px;background:linear-gradient(#75462c,#3d251b);color:#ffe4c5;font:inherit;cursor:pointer;transition:filter .18s ease,box-shadow .18s ease,transform .18s ease}
+button:hover{filter:brightness(1.2);box-shadow:0 0 16px rgba(242,163,94,.18);transform:translateY(-1px)}
+button:active{transform:translateY(0)}
+button:focus-visible{outline:2px solid var(--ember-light);outline-offset:3px}
+::selection{background:rgba(229,125,61,.38);color:#fff5e9}
+@media(min-width:1100px){.game-wrapper{padding:26px}.controls{gap:16px}}
+@media(max-width:760px){body{padding:14px;align-items:flex-start}.game-wrapper{padding:16px}.controls>div{flex-basis:calc(50% - 8px)}}
+@media(max-width:600px){body{padding:8px}.game-wrapper{padding:12px;border-radius:5px}header{flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:12px}h1{font-size:17px;letter-spacing:1.2px}header p{font-size:8px;letter-spacing:1px}.status{padding:6px 10px;font-size:9px}.controls{flex-direction:column;gap:10px;padding:14px 0}.controls>div{flex-basis:auto;padding:12px}footer{font-size:9px;letter-spacing:.8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
