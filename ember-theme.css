@@ -64,3 +64,6 @@ kbd{padding:3px 7px;color:#ffe3c4;border:1px solid rgba(224,158,107,.24);border-
 
 /* 14. Style scrollbar to match game palette */
 *{scrollbar-width:thin;scrollbar-color:#805033 #17100c}*::-webkit-scrollbar{width:9px;height:9px}*::-webkit-scrollbar-track{background:#17100c}*::-webkit-scrollbar-thumb{background:linear-gradient(#a66b43,#5a3523);border:2px solid #17100c;border-radius:8px}
+
+/* 15. Add consistent link styling */
+a{color:#ffc18a;text-decoration-color:rgba(255,193,138,.4);text-underline-offset:3px}a:hover{color:#ffe0bb;text-decoration-color:currentColor}
