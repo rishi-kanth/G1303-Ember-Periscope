@@ -61,3 +61,6 @@ button:focus-visible,kbd:focus-visible{box-shadow:0 0 0 3px rgba(255,155,82,.18)
 
 /* 13. Refine keyboard keycap appearance */
 kbd{padding:3px 7px;color:#ffe3c4;border:1px solid rgba(224,158,107,.24);border-bottom-color:rgba(0,0,0,.5);box-shadow:inset 0 1px rgba(255,255,255,.1),0 2px 0 #1b120e}
+
+/* 14. Style scrollbar to match game palette */
+*{scrollbar-width:thin;scrollbar-color:#805033 #17100c}*::-webkit-scrollbar{width:9px;height:9px}*::-webkit-scrollbar-track{background:#17100c}*::-webkit-scrollbar-thumb{background:linear-gradient(#a66b43,#5a3523);border:2px solid #17100c;border-radius:8px}
