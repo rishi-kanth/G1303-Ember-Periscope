@@ -225,3 +225,13 @@ h1 {
   line-height: 1.15;
   text-shadow: 0 0 22px rgba(255, 163, 85, .25);
 }
+
+
+/* Refine the subtitle typography */
+header p {
+  color: #b69a82;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  line-height: 1.7;
+}
