@@ -151,3 +151,19 @@ button:focus-visible,canvas:focus-visible{outline:2px solid #ffc078;outline-offs
 kbd { display:inline-block; min-width:27px; text-align:center; }
 footer { line-height:1.8; }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Introduce reusable forge theme tokens */
+:root {
+  color-scheme: dark;
+  --forge-bg: #100b09;
+  --forge-panel: #211713;
+  --forge-panel-soft: #2a1b14;
+  --forge-line: rgba(226, 151, 91, .24);
+  --forge-ember: #ffad62;
+  --forge-gold: #ffd49b;
+  --forge-muted: #bda38e;
+  --forge-text: #f8e8d5;
+  --forge-glow: rgba(255, 126, 47, .2);
+  --forge-radius: 8px;
+}
