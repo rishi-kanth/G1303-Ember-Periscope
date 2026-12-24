@@ -79,3 +79,6 @@ canvas{max-width:100%;height:auto;display:block;margin-inline:auto}
 
 /* 19. Polish high-density mobile typography */
 @media(max-width:420px){.game-wrapper{padding:10px}.controls p{font-size:10px;line-height:1.65}kbd{min-width:24px;padding-inline:5px}footer{font-size:8px}}
+
+/* 20. Add final warm ambient interaction accents */
+.game-wrapper:focus-within{border-color:rgba(255,174,112,.82);box-shadow:0 26px 80px rgba(0,0,0,.72),0 0 30px rgba(194,91,43,.12)}@media(hover:none){.controls>div:hover,button:hover{transform:none}}
