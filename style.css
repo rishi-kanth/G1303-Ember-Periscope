@@ -213,3 +213,15 @@ header {
   border-bottom: 1px solid var(--forge-line);
   margin-bottom: 18px;
 }
+
+
+/* Give the game title a distinctive display font */
+h1 {
+  color: var(--forge-gold);
+  font-family: "Oxanium", sans-serif;
+  font-size: clamp(20px, 2.5vw, 30px);
+  font-weight: 800;
+  letter-spacing: .095em;
+  line-height: 1.15;
+  text-shadow: 0 0 22px rgba(255, 163, 85, .25);
+}
