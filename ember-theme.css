@@ -73,3 +73,6 @@ button:hover{border-color:#d18a58;background:linear-gradient(#895334,#4b2c1d);bo
 
 /* 17. Add refined canvas responsive sizing */
 canvas{max-width:100%;height:auto;display:block;margin-inline:auto}
+
+/* 18. Improve compact layout spacing */
+@media(max-width:760px){.controls>div{gap:8px}.controls h3{font-size:10px}}
