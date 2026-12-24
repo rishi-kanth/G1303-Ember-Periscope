@@ -49,3 +49,6 @@ canvas{background:#100c09;outline:1px solid rgba(255,205,157,.08);outline-offset
 
 /* 9. Add warm focus treatment to interactive controls */
 button:focus-visible,kbd:focus-visible{box-shadow:0 0 0 3px rgba(255,155,82,.18)}
+
+/* 10. Refine control card surface gradients */
+.controls>div{background:linear-gradient(145deg,rgba(75,44,29,.36),rgba(19,15,13,.62));box-shadow:inset 0 1px rgba(255,224,190,.045)}
